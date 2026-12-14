@@ -1,22 +1,27 @@
-# Transformato
-Herramienta que aplica un formato de texto estructurado por expresiones regulares a los archivos de una carpeta indicada
+# Limpiador Intelisis y SQL
 
-Descargar las utilerias en mis repositorios
+Limpia comentarios y normaliza espacios en archivos SQL y componentes Intelisis.
 
-    git clone https://github.com/Craken420/Utilerias.git
-   
-Instalar las dependencias
+## Estado e historia
 
-    npm i
+Este repositorio conserva el código y el historial originales de **Transformato**. Para consultar la versión consolidada, mantenida y lista para ejecutar, visita la [edición actual de Limpiador Intelisis y SQL](https://github.com/luisangeltech/HerramientasIntelisis/tree/master/LimpiadorIntelisisSQL).
 
-Cambiar a la rama transformato en el repositorio Utilerias
+La colección mantiene la historia de esta herramienta separada de las demás y evita reescribir sus commits antiguos.
 
-    git checkout transformato
-    
-Crea la carpeta Testing
+## Ejecutar la versión actual
 
-    mkdir Testing
+Clona la colección general y sigue las instrucciones de su guía:
 
-Correr herramienta
+```bash
+git clone https://github.com/luisangeltech/HerramientasIntelisis.git
+cd HerramientasIntelisis
+npm install
+npm run limpiar:archivos
+```
 
-    node transformato
+La guía de la [colección completa](https://github.com/luisangeltech/HerramientasIntelisis#readme) documenta entradas, resultados y las demás herramientas. Los archivos de Testing/ se conservan como entradas; cada resultado se escribe en output/.
+
+## Repositorio histórico
+
+- [Código e historial de Transformato](https://github.com/luisangeltech/Transformato)
+- [Versión actual ejecutable en HerramientasIntelisis](https://github.com/luisangeltech/HerramientasIntelisis/tree/master/LimpiadorIntelisisSQL)
