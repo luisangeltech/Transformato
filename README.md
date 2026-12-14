@@ -1,27 +1,35 @@
 # Limpiador Intelisis y SQL
 
-Limpia comentarios y normaliza espacios en archivos SQL y componentes Intelisis.
+Limpia comentarios SQL y normaliza espacios de componentes Intelisis.
 
-## Estado e historia
+## Requisitos
 
-Este repositorio conserva el código y el historial originales de **Transformato**. Para consultar la versión consolidada, mantenida y lista para ejecutar, visita la [edición actual de Limpiador Intelisis y SQL](https://github.com/luisangeltech/HerramientasIntelisis/tree/master/LimpiadorIntelisisSQL).
+- Node.js 18 o posterior.
+- npm.
 
-La colección mantiene la historia de esta herramienta separada de las demás y evita reescribir sus commits antiguos.
-
-## Ejecutar la versión actual
-
-Clona la colección general y sigue las instrucciones de su guía:
+## Instalación y uso
 
 ```bash
-git clone https://github.com/luisangeltech/HerramientasIntelisis.git
-cd HerramientasIntelisis
+git clone https://github.com/luisangeltech/Transformato.git
+cd Transformato
 npm install
-npm run limpiar:archivos
+npm start
 ```
 
-La guía de la [colección completa](https://github.com/luisangeltech/HerramientasIntelisis#readme) documenta entradas, resultados y las demás herramientas. Los archivos de Testing/ se conservan como entradas; cada resultado se escribe en output/.
+También puedes ejecutar el comando con su nombre descriptivo:
 
-## Repositorio histórico
+`npm run limpiar:archivos`
 
-- [Código e historial de Transformato](https://github.com/luisangeltech/Transformato)
-- [Versión actual ejecutable en HerramientasIntelisis](https://github.com/luisangeltech/HerramientasIntelisis/tree/master/LimpiadorIntelisisSQL)
+Los archivos de entrada se encuentran en `src/LimpiadorIntelisisSQL/Testing/`. Los resultados se escriben en `src/LimpiadorIntelisisSQL/output/`; las entradas no se sobrescriben.
+
+## Pruebas
+
+```bash
+npm test
+```
+
+Las pruebas usan archivos temporales y verifican que los ejemplos de entrada permanezcan intactos.
+
+## Historia
+
+Este repositorio conserva la historia original de **Transformato** y ahora incluye una versión ejecutable autónoma. Esta herramienta también forma parte de la [colección HerramientasIntelisis](https://github.com/luisangeltech/HerramientasIntelisis/tree/master/LimpiadorIntelisisSQL).

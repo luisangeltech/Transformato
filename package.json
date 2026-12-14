@@ -1,23 +1,22 @@
 {
-  "name": "Transformato",
-  "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
   "dependencies": {
-    "chardet": "^0.7.0",
-    "filequeue": "^0.5.0",
-    "fq": "^0.4.1",
-    "fs": "0.0.1-security",
-    "iconv-lite": "^0.4.24",
-    "path": "^0.12.7",
+    "iconv-lite": "^0.5.2",
     "ramda": "^0.26.1",
-    "replace-in-file": "^3.4.3",
-    "util": "^0.11.1"
-  }
+    "chardet": "^0.8.0"
+  },
+  "scripts": {
+    "test": "node --test",
+    "limpiar:archivos": "node src/LimpiadorIntelisisSQL/index.js",
+    "start": "node src/LimpiadorIntelisisSQL/index.js",
+    "verify": "npm test"
+  },
+  "version": "2.0.0",
+  "description": "Limpia comentarios SQL y normaliza espacios de componentes Intelisis.",
+  "author": "Luis Angel Peña",
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "ISC",
+  "main": "src/LimpiadorIntelisisSQL/index.js",
+  "name": "intelisis-limpiador-sql"
 }
