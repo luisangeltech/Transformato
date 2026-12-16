@@ -2,6 +2,14 @@
 
 Limpia comentarios SQL y normaliza espacios de componentes Intelisis.
 
+## Tecnologías relevantes
+
+- **Node.js `>=18`** (CommonJS, `node:fs`, `node:path`) y runner nativo **`node --test`**
+- **JavaScript** y **SQL (T-SQL / Intelisis)**
+- **Ramda `^0.26.1`**
+- **iconv-lite `^0.5.2`** y **chardet `^0.8.0`** (detección y lectura de codificación)
+- **Expresiones regulares** para limpieza de políticas, comentarios SQL y espacios
+
 ## Requisitos
 
 - Node.js 18 o posterior.
